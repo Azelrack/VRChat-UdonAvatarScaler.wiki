@@ -5,4 +5,4 @@ How to do a new release ?
 4. Properly tag this commit using the same tag as the one updated in package.json and push the tag
 5. Push master
 6. Create a new release on github that includes an export of .unitypackage and zip
-7. Launch in the VPM listing project the job to update the listing
+7. In the VPM listing project, start the update listing job
